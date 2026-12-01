@@ -28,7 +28,6 @@ def get_model():
 
 
 st.title("Vehicle Detection")
-st.caption(f"Model: `{MODEL_REPO}/{MODEL_FILE}`")
 
 try:
     model = get_model()
